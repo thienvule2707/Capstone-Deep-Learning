@@ -1,9 +1,9 @@
 # Đọc hoá đơn tiếng Việt với PaddleOCR
 
-| Cách dùng | Dành cho | Chạy ở |
-|---|---|---|
-| **Web (Gradio)** | Người dùng muốn kéo thả ảnh và xem kết quả | http://127.0.0.1:7860 |
-| **API (FastAPI)** | Chương trình khác gửi ảnh lên và nhận JSON | http://127.0.0.1:8000 |
+| Cách dùng | Chạy ở |
+|---|---|
+| **Web (Gradio)** | http://127.0.0.1:7860 |
+| **API (FastAPI)** | http://127.0.0.1:8000 |
 
 ---
 
@@ -57,6 +57,7 @@ API xử lý **mỗi lần một ảnh** (khoảng 3–9 giây/ảnh trên CPU).
 ├── api/api.py             API FastAPI
 ├── tests/                 Test bằng pytest
 ├── data/bills/            Dữ liệu sau khi tải (tạo ở bước 3)
+├── models/                Model PaddleOCR, tự tải về ở lần chạy đầu
 ├── pyproject.toml         Danh sách thư viện
 └── uv.lock                Phiên bản chính xác của từng thư viện
 ```
