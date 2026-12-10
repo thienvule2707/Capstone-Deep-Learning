@@ -1973,6 +1973,7 @@ name = "receipt-ocr"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "fastapi" },
     { name = "gradio" },
     { name = "huggingface-hub" },
     { name = "jiwer" },
@@ -1980,9 +1981,11 @@ dependencies = [
     { name = "opencv-python" },
     { name = "paddleocr" },
     { name = "paddlepaddle" },
+    { name = "python-multipart" },
     { name = "pyyaml" },
     { name = "rapidfuzz" },
     { name = "scikit-learn" },
+    { name = "uvicorn" },
 ]
 
 [package.dev-dependencies]
@@ -1994,6 +1997,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
+    { name = "fastapi", specifier = ">=0.166.0" },
     { name = "gradio", specifier = ">=6.33.0" },
     { name = "huggingface-hub", specifier = ">=2.6.0" },
     { name = "jiwer", specifier = ">=4.0.0" },
@@ -2001,9 +2005,11 @@ requires-dist = [
     { name = "opencv-python", specifier = ">=5.1.0.95" },
     { name = "paddleocr", specifier = ">=3.8.0" },
     { name = "paddlepaddle", specifier = ">=3.3.1" },
+    { name = "python-multipart", specifier = ">=0.0.34" },
     { name = "pyyaml", specifier = ">=6.0.2" },
     { name = "rapidfuzz", specifier = ">=3.14.7" },
     { name = "scikit-learn", specifier = ">=1.10.0" },
+    { name = "uvicorn", specifier = ">=0.56.0" },
 ]
 
 [package.metadata.requires-dev]
