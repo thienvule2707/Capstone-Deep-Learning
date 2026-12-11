@@ -40,7 +40,7 @@ def score_receipt(segments, ocr_lines):
     ]
     matched_references = [segment for segment, _ in matched_pairs]
     matched_hypotheses = [line for _, line in matched_pairs]
-    if not matched_pairs:  # jiwer.cer([], []) trả về 0 = "đúng hết": không khớp được đoạn nào thì phải tính là sai hết
+    if not matched_pairs:
         return {
             "detection_recall": 0.0,
             "recognition_cer": 1.0,

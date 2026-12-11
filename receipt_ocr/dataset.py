@@ -15,8 +15,8 @@ import numpy as np
 from huggingface_hub import hf_hub_download
 from sklearn.model_selection import train_test_split
 
-REPOSITORY_ID = "wuiynosuy/Bill_dataset_vietnamese"
-REVISION = "8db63f8b3a47921eaa4662d097b201442f1de7bc"  # khoá phiên bản dataset: chạy lại vẫn ra đúng 100 ảnh cũ
+HF_ID = "wuiynosuy/Bill_dataset_vietnamese"
+REVISION = "8db63f8b3a47921eaa4662d097b201442f1de7bc"
 SEED = 42
 SAMPLE_SIZE = 100
 SPLIT_SIZES = {"train": 70, "validation": 15, "test": 15}
@@ -38,9 +38,7 @@ def is_clean_image(image_bytes):
 def download_file(file_name):
     """Download từ HF"""
     return Path(
-        hf_hub_download(
-            REPOSITORY_ID, file_name, repo_type="dataset", revision=REVISION
-        )
+        hf_hub_download(HF_ID, file_name, repo_type="dataset", revision=REVISION)
     )
 
 

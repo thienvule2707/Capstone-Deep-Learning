@@ -174,3 +174,8 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
+# PaddleOCR models, tự tải về ở lần chạy đầu (receipt_ocr/ocr.py)
+models/
+
+# Dữ liệu hoá đơn, tải lại bằng download_dataset() (receipt_ocr/dataset.py)
+data/

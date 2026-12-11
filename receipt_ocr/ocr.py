@@ -1,4 +1,9 @@
+import os
 from pathlib import Path
+
+MODELS_DIRECTORY = Path(__file__).resolve().parent.parent / "models"
+# PaddleX chỉ đọc biến này lúc import, nên phải đặt trước dòng import paddleocr bên dưới
+os.environ.setdefault("PADDLE_PDX_CACHE_HOME", str(MODELS_DIRECTORY))
 
 import cv2
 import numpy as np
@@ -20,9 +25,7 @@ def load_models(recognition_model_name=MODEL_NAME):
 
 
 def model_dictionary(model_name=MODEL_NAME):
-    config_path = (
-        Path.home() / ".paddlex" / "official_models" / model_name / "inference.yml"
-    )
+    config_path = MODELS_DIRECTORY / "official_models" / model_name / "inference.yml"
     dictionary = set(
         yaml.safe_load(config_path.read_text(encoding="utf-8"))["PostProcess"][
             "character_dict"
